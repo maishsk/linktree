@@ -25,7 +25,7 @@ python3 -m http.server 8000     # then open http://localhost:8000
 
 ## Edit links
 
-The social icons and link buttons are plain HTML in `index.html`. Copy an existing `<li>` and change its URL, title and icon. Icons are SVG symbols at the top of `<body>` (`#i-linkedin`, `#i-x`, `#i-github`, `#i-youtube`, `#i-rss`, `#i-globe`, `#i-pen`).
+The social icons and link buttons are plain HTML in `index.html`. Copy an existing `<li>` and change its URL, title and icon. Icons are SVG symbols at the top of `<body>` (`#i-linkedin`, `#i-x`, `#i-github`, `#i-youtube`, `#i-rss`, `#i-globe`, `#i-pen`, `#i-calendar`).
 
 ## Deploy
 
